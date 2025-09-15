@@ -1,1 +1,5 @@
-Welcome to the homework wiki!
+# 작성자
+* 이름: 최이설
+* 학년: 1학년
+* 학과: IT학부
+* 학번: 202510079
